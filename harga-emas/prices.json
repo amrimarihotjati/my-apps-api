@@ -1,103 +1,103 @@
 {
-    "last_updated": "2026-11-30 05:59:31",
+    "last_updated": "2026-11-30 11:05:46",
     "vendor": "Galeri24",
     "prices": [
         {
             "weight": "0.5",
             "unit": "gram - ANTAM",
-            "buy_price": 1104000,
-            "sell_price": 1327000,
-            "change_nominal": 1000,
-            "change_percentage": 0.08,
-            "trend": "up"
+            "buy_price": 1112000,
+            "sell_price": 1330000,
+            "change_nominal": -1000,
+            "change_percentage": -0.08,
+            "trend": "down"
         },
         {
             "weight": "1",
             "unit": "gram - ANTAM",
-            "buy_price": 2208000,
-            "sell_price": 2552000,
-            "change_nominal": -1000,
-            "change_percentage": -0.04,
-            "trend": "down"
+            "buy_price": 2225000,
+            "sell_price": 2557000,
+            "change_nominal": 0,
+            "change_percentage": 0.0,
+            "trend": "flat"
         },
         {
             "weight": "2",
             "unit": "gram - ANTAM",
-            "buy_price": 4417000,
-            "sell_price": 5043000,
-            "change_nominal": 2000,
-            "change_percentage": 0.04,
-            "trend": "up"
+            "buy_price": 4450000,
+            "sell_price": 5053000,
+            "change_nominal": 0,
+            "change_percentage": 0.0,
+            "trend": "flat"
         },
         {
             "weight": "3",
             "unit": "gram - ANTAM",
-            "buy_price": 6626000,
-            "sell_price": 7539000,
-            "change_nominal": 1000,
-            "change_percentage": 0.01,
-            "trend": "up"
+            "buy_price": 6675000,
+            "sell_price": 7554000,
+            "change_nominal": -2000,
+            "change_percentage": -0.03,
+            "trend": "down"
         },
         {
             "weight": "5",
             "unit": "gram - ANTAM",
-            "buy_price": 11044000,
-            "sell_price": 12531000,
-            "change_nominal": 0,
-            "change_percentage": 0.0,
-            "trend": "flat"
+            "buy_price": 11126000,
+            "sell_price": 12556000,
+            "change_nominal": -1000,
+            "change_percentage": -0.01,
+            "trend": "down"
         },
         {
             "weight": "10",
             "unit": "gram - ANTAM",
-            "buy_price": 22089000,
-            "sell_price": 25005000,
-            "change_nominal": 0,
-            "change_percentage": 0.0,
-            "trend": "flat"
+            "buy_price": 22253000,
+            "sell_price": 25056000,
+            "change_nominal": -1000,
+            "change_percentage": -0.0,
+            "trend": "down"
         },
         {
             "weight": "25",
             "unit": "gram - ANTAM",
-            "buy_price": 54950000,
-            "sell_price": 62384000,
+            "buy_price": 55358000,
+            "sell_price": 62511000,
+            "change_nominal": -1000,
+            "change_percentage": -0.0,
+            "trend": "down"
+        },
+        {
+            "weight": "50",
+            "unit": "gram - ANTAM",
+            "buy_price": 110716000,
+            "sell_price": 124942000,
             "change_nominal": 1000,
             "change_percentage": 0.0,
             "trend": "up"
         },
         {
-            "weight": "50",
-            "unit": "gram - ANTAM",
-            "buy_price": 109901000,
-            "sell_price": 124688000,
-            "change_nominal": -2000,
-            "change_percentage": -0.0,
-            "trend": "down"
-        },
-        {
             "weight": "100",
             "unit": "gram - ANTAM",
-            "buy_price": 219802000,
-            "sell_price": 249297000,
-            "change_nominal": -1000,
-            "change_percentage": -0.0,
-            "trend": "down"
+            "buy_price": 221433000,
+            "sell_price": 249804000,
+            "change_nominal": 2000,
+            "change_percentage": 0.0,
+            "trend": "up"
         },
         {
             "weight": "0.5",
             "unit": "gram - ANTAM BATIK",
             "buy_price": 1164000,
             "sell_price": 0,
-            "change_nominal": 2000,
+            "change_nominal": 0,
             "change_percentage": 0.0,
-            "trend": "up"
+            "trend": "flat"
         },
         {
             "weight": "1",
             "unit": "gram - ANTAM BATIK",
             "buy_price": 2328000,
             "sell_price": 0,
-            "change_nominal": 2000,
+            "change_nominal": 1000,
             "change_percentage": 0.0,
             "trend": "up"
         },
@@ -106,9 +106,9 @@
             "unit": "gram - ANTAM BATIK",
             "buy_price": 18631000,
             "sell_price": 0,
-            "change_nominal": -1000,
+            "change_nominal": 0,
             "change_percentage": 0.0,
-            "trend": "down"
+            "trend": "flat"
         },
         {
             "weight": "10",
@@ -124,33 +124,33 @@
             "unit": "gram - ANTAM BATIK",
             "buy_price": 46531000,
             "sell_price": 0,
-            "change_nominal": 2000,
+            "change_nominal": -2000,
             "change_percentage": 0.0,
-            "trend": "up"
+            "trend": "down"
         },
         {
             "weight": "0.5",
             "unit": "gram - ANTAM MULIA RETRO",
-            "buy_price": 1104000,
-            "sell_price": 1280000,
-            "change_nominal": -2000,
-            "change_percentage": -0.16,
-            "trend": "down"
+            "buy_price": 1112000,
+            "sell_price": 1288000,
+            "change_nominal": 0,
+            "change_percentage": 0.0,
+            "trend": "flat"
         },
         {
             "weight": "1",
             "unit": "gram - ANTAM MULIA RETRO",
-            "buy_price": 2208000,
-            "sell_price": 2376000,
-            "change_nominal": 1000,
-            "change_percentage": 0.04,
-            "trend": "up"
+            "buy_price": 2225000,
+            "sell_price": 2392000,
+            "change_nominal": 0,
+            "change_percentage": 0.0,
+            "trend": "flat"
         },
         {
             "weight": "2",
             "unit": "gram - ANTAM MULIA RETRO",
-            "buy_price": 4417000,
-            "sell_price": 4675000,
+            "buy_price": 4450000,
+            "sell_price": 4707000,
             "change_nominal": -2000,
             "change_percentage": -0.04,
             "trend": "down"
@@ -158,17 +158,17 @@
         {
             "weight": "3",
             "unit": "gram - ANTAM MULIA RETRO",
-            "buy_price": 6626000,
-            "sell_price": 6923000,
-            "change_nominal": -1000,
-            "change_percentage": -0.01,
+            "buy_price": 6675000,
+            "sell_price": 6971000,
+            "change_nominal": -2000,
+            "change_percentage": -0.03,
             "trend": "down"
         },
         {
             "weight": "5",
             "unit": "gram - ANTAM MULIA RETRO",
-            "buy_price": 11044000,
-            "sell_price": 11607000,
+            "buy_price": 11126000,
+            "sell_price": 11686000,
             "change_nominal": 2000,
             "change_percentage": 0.02,
             "trend": "up"
@@ -176,35 +176,35 @@
         {
             "weight": "10",
             "unit": "gram - ANTAM MULIA RETRO",
-            "buy_price": 22089000,
-            "sell_price": 23111000,
-            "change_nominal": 2000,
-            "change_percentage": 0.01,
-            "trend": "up"
+            "buy_price": 22253000,
+            "sell_price": 23269000,
+            "change_nominal": 0,
+            "change_percentage": 0.0,
+            "trend": "flat"
         },
         {
             "weight": "25",
             "unit": "gram - ANTAM MULIA RETRO",
-            "buy_price": 54950000,
-            "sell_price": 57634000,
-            "change_nominal": -2000,
-            "change_percentage": -0.0,
-            "trend": "down"
-        },
-        {
-            "weight": "50",
-            "unit": "gram - ANTAM MULIA RETRO",
-            "buy_price": 109901000,
-            "sell_price": 115209000,
+            "buy_price": 55358000,
+            "sell_price": 58027000,
             "change_nominal": 2000,
             "change_percentage": 0.0,
             "trend": "up"
         },
         {
+            "weight": "50",
+            "unit": "gram - ANTAM MULIA RETRO",
+            "buy_price": 110716000,
+            "sell_price": 115997000,
+            "change_nominal": -2000,
+            "change_percentage": -0.0,
+            "trend": "down"
+        },
+        {
             "weight": "100",
             "unit": "gram - ANTAM MULIA RETRO",
-            "buy_price": 219802000,
-            "sell_price": 230192000,
+            "buy_price": 221433000,
+            "sell_price": 231764000,
             "change_nominal": 0,
             "change_percentage": 0.0,
             "trend": "flat"
@@ -212,35 +212,35 @@
         {
             "weight": "0.5",
             "unit": "gram - ANTAM NON PEGADAIAN",
-            "buy_price": 1052000,
-            "sell_price": 1280000,
-            "change_nominal": -2000,
-            "change_percentage": -0.16,
-            "trend": "down"
+            "buy_price": 1059000,
+            "sell_price": 1288000,
+            "change_nominal": 0,
+            "change_percentage": 0.0,
+            "trend": "flat"
         },
         {
             "weight": "1",
             "unit": "gram - ANTAM NON PEGADAIAN",
-            "buy_price": 2104000,
-            "sell_price": 2376000,
-            "change_nominal": 2000,
-            "change_percentage": 0.08,
-            "trend": "up"
+            "buy_price": 2119000,
+            "sell_price": 2392000,
+            "change_nominal": 0,
+            "change_percentage": 0.0,
+            "trend": "flat"
         },
         {
             "weight": "2",
             "unit": "gram - ANTAM NON PEGADAIAN",
-            "buy_price": 4208000,
-            "sell_price": 4675000,
-            "change_nominal": -2000,
-            "change_percentage": -0.04,
-            "trend": "down"
+            "buy_price": 4239000,
+            "sell_price": 4707000,
+            "change_nominal": 1000,
+            "change_percentage": 0.02,
+            "trend": "up"
         },
         {
             "weight": "3",
             "unit": "gram - ANTAM NON PEGADAIAN",
-            "buy_price": 6312000,
-            "sell_price": 6923000,
+            "buy_price": 6359000,
+            "sell_price": 6971000,
             "change_nominal": 2000,
             "change_percentage": 0.03,
             "trend": "up"
@@ -248,44 +248,44 @@
         {
             "weight": "5",
             "unit": "gram - ANTAM NON PEGADAIAN",
-            "buy_price": 10521000,
-            "sell_price": 11607000,
-            "change_nominal": 2000,
-            "change_percentage": 0.02,
-            "trend": "up"
+            "buy_price": 10599000,
+            "sell_price": 11686000,
+            "change_nominal": -1000,
+            "change_percentage": -0.01,
+            "trend": "down"
         },
         {
             "weight": "10",
             "unit": "gram - ANTAM NON PEGADAIAN",
-            "buy_price": 21042000,
-            "sell_price": 23111000,
-            "change_nominal": 0,
-            "change_percentage": 0.0,
-            "trend": "flat"
+            "buy_price": 21198000,
+            "sell_price": 23269000,
+            "change_nominal": -2000,
+            "change_percentage": -0.01,
+            "trend": "down"
         },
         {
             "weight": "25",
             "unit": "gram - ANTAM NON PEGADAIAN",
-            "buy_price": 52606000,
-            "sell_price": 57634000,
-            "change_nominal": -2000,
+            "buy_price": 52997000,
+            "sell_price": 58027000,
+            "change_nominal": -1000,
             "change_percentage": -0.0,
             "trend": "down"
         },
         {
             "weight": "50",
             "unit": "gram - ANTAM NON PEGADAIAN",
-            "buy_price": 105213000,
-            "sell_price": 115209000,
-            "change_nominal": -2000,
-            "change_percentage": -0.0,
-            "trend": "down"
+            "buy_price": 105994000,
+            "sell_price": 115997000,
+            "change_nominal": 1000,
+            "change_percentage": 0.0,
+            "trend": "up"
         },
         {
             "weight": "100",
             "unit": "gram - ANTAM NON PEGADAIAN",
-            "buy_price": 210427000,
-            "sell_price": 230192000,
+            "buy_price": 211989000,
+            "sell_price": 231764000,
             "change_nominal": 1000,
             "change_percentage": 0.0,
             "trend": "up"
@@ -295,168 +295,168 @@
             "unit": "gram - BABY GALERI 24",
             "buy_price": 10000,
             "sell_price": 15000,
-            "change_nominal": 2000,
-            "change_percentage": 13.33,
-            "trend": "up"
+            "change_nominal": 0,
+            "change_percentage": 0.0,
+            "trend": "flat"
         },
         {
             "weight": "0.02",
             "unit": "gram - BABY GALERI 24",
             "buy_price": 65000,
-            "sell_price": 103000,
+            "sell_price": 104000,
             "change_nominal": -1000,
-            "change_percentage": -0.97,
+            "change_percentage": -0.96,
             "trend": "down"
         },
         {
             "weight": "0.05",
             "unit": "gram - BABY GALERI 24",
-            "buy_price": 141000,
-            "sell_price": 197000,
-            "change_nominal": 2000,
-            "change_percentage": 1.02,
-            "trend": "up"
+            "buy_price": 142000,
+            "sell_price": 198000,
+            "change_nominal": -2000,
+            "change_percentage": -1.01,
+            "trend": "down"
         },
         {
             "weight": "0.1",
             "unit": "gram - BABY GALERI 24",
-            "buy_price": 239000,
-            "sell_price": 314000,
-            "change_nominal": -1000,
-            "change_percentage": -0.32,
-            "trend": "down"
+            "buy_price": 241000,
+            "sell_price": 317000,
+            "change_nominal": 0,
+            "change_percentage": 0.0,
+            "trend": "flat"
         },
         {
             "weight": "0.2",
             "unit": "gram - BABY GALERI 24",
-            "buy_price": 457000,
-            "sell_price": 604000,
-            "change_nominal": -2000,
-            "change_percentage": -0.33,
+            "buy_price": 460000,
+            "sell_price": 608000,
+            "change_nominal": -1000,
+            "change_percentage": -0.16,
             "trend": "down"
         },
         {
             "weight": "0.25",
             "unit": "gram - BABY GALERI 24",
             "buy_price": 0,
-            "sell_price": 1008000,
-            "change_nominal": 0,
-            "change_percentage": 0.0,
-            "trend": "flat"
+            "sell_price": 1014000,
+            "change_nominal": 1000,
+            "change_percentage": 0.1,
+            "trend": "up"
         },
         {
             "weight": "0.3",
             "unit": "gram - BABY GALERI 24",
-            "buy_price": 686000,
-            "sell_price": 855000,
-            "change_nominal": -2000,
-            "change_percentage": -0.23,
+            "buy_price": 691000,
+            "sell_price": 861000,
+            "change_nominal": -1000,
+            "change_percentage": -0.12,
             "trend": "down"
         },
         {
             "weight": "0.4",
             "unit": "gram - BABY GALERI 24",
-            "buy_price": 914000,
-            "sell_price": 1102000,
-            "change_nominal": 2000,
-            "change_percentage": 0.18,
-            "trend": "up"
+            "buy_price": 921000,
+            "sell_price": 1109000,
+            "change_nominal": -1000,
+            "change_percentage": -0.09,
+            "trend": "down"
         },
         {
             "weight": "0.5",
             "unit": "gram - BABY GALERI 24",
-            "buy_price": 1132000,
-            "sell_price": 1322000,
-            "change_nominal": -2000,
-            "change_percentage": -0.15,
-            "trend": "down"
+            "buy_price": 1141000,
+            "sell_price": 1332000,
+            "change_nominal": 1000,
+            "change_percentage": 0.08,
+            "trend": "up"
         },
         {
             "weight": "1.5",
             "unit": "gram - BABY SERIES INVESTASI",
             "buy_price": 0,
-            "sell_price": 4235000,
-            "change_nominal": 2000,
-            "change_percentage": 0.05,
-            "trend": "up"
+            "sell_price": 4265000,
+            "change_nominal": -2000,
+            "change_percentage": -0.05,
+            "trend": "down"
         },
         {
             "weight": "1.5",
             "unit": "gram - BABY SERIES TUMBUHAN",
             "buy_price": 0,
-            "sell_price": 4235000,
-            "change_nominal": -1000,
-            "change_percentage": -0.02,
-            "trend": "down"
+            "sell_price": 4265000,
+            "change_nominal": 0,
+            "change_percentage": 0.0,
+            "trend": "flat"
         },
         {
             "weight": "0.02",
             "unit": "gram - BATIK SERIES",
             "buy_price": 0,
-            "sell_price": 102000,
-            "change_nominal": -2000,
-            "change_percentage": -1.96,
-            "trend": "down"
+            "sell_price": 103000,
+            "change_nominal": 0,
+            "change_percentage": 0.0,
+            "trend": "flat"
         },
         {
             "weight": "0.04",
             "unit": "gram - BATIK SERIES",
             "buy_price": 0,
-            "sell_price": 244000,
-            "change_nominal": -1000,
-            "change_percentage": -0.41,
-            "trend": "down"
+            "sell_price": 245000,
+            "change_nominal": 1000,
+            "change_percentage": 0.41,
+            "trend": "up"
         },
         {
             "weight": "0.05",
             "unit": "gram - BATIK SERIES",
             "buy_price": 0,
-            "sell_price": 289000,
-            "change_nominal": -1000,
-            "change_percentage": -0.35,
-            "trend": "down"
+            "sell_price": 291000,
+            "change_nominal": 0,
+            "change_percentage": 0.0,
+            "trend": "flat"
         },
         {
             "weight": "0.1",
             "unit": "gram - BATIK SERIES",
             "buy_price": 0,
-            "sell_price": 467000,
-            "change_nominal": 1000,
-            "change_percentage": 0.21,
+            "sell_price": 470000,
+            "change_nominal": 2000,
+            "change_percentage": 0.43,
             "trend": "up"
         },
         {
             "weight": "0.5",
             "unit": "gram - BATIK SERIES",
             "buy_price": 0,
-            "sell_price": 1319000,
-            "change_nominal": 2000,
-            "change_percentage": 0.15,
-            "trend": "up"
+            "sell_price": 1329000,
+            "change_nominal": -1000,
+            "change_percentage": -0.08,
+            "trend": "down"
         },
         {
             "weight": "2",
             "unit": "gram - BATIK SERIES",
-            "buy_price": 4417000,
-            "sell_price": 4989000,
-            "change_nominal": 2000,
-            "change_percentage": 0.04,
-            "trend": "up"
+            "buy_price": 4450000,
+            "sell_price": 5025000,
+            "change_nominal": -1000,
+            "change_percentage": -0.02,
+            "trend": "down"
         },
         {
             "weight": "2.2",
             "unit": "gram - BATIK SERIES",
             "buy_price": 0,
-            "sell_price": 6334000,
-            "change_nominal": -1000,
-            "change_percentage": -0.02,
+            "sell_price": 6379000,
+            "change_nominal": -2000,
+            "change_percentage": -0.03,
             "trend": "down"
         },
         {
             "weight": "4.2",
             "unit": "gram - BATIK SERIES",
             "buy_price": 0,
-            "sell_price": 10884000,
+            "sell_price": 10963000,
             "change_nominal": -2000,
             "change_percentage": -0.02,
             "trend": "down"
@@ -464,44 +464,44 @@
         {
             "weight": "5",
             "unit": "gram - BATIK SERIES",
-            "buy_price": 11044000,
-            "sell_price": 12049000,
-            "change_nominal": -2000,
-            "change_percentage": -0.02,
-            "trend": "down"
+            "buy_price": 11126000,
+            "sell_price": 12138000,
+            "change_nominal": 1000,
+            "change_percentage": 0.01,
+            "trend": "up"
         },
         {
             "weight": "10",
             "unit": "gram - BATIK SERIES",
-            "buy_price": 22089000,
-            "sell_price": 23759000,
-            "change_nominal": -1000,
-            "change_percentage": -0.0,
-            "trend": "down"
+            "buy_price": 22253000,
+            "sell_price": 23934000,
+            "change_nominal": 0,
+            "change_percentage": 0.0,
+            "trend": "flat"
         },
         {
             "weight": "1.06",
             "unit": "gram - DINAR G24",
-            "buy_price": 2341000,
-            "sell_price": 2432000,
-            "change_nominal": -2000,
-            "change_percentage": -0.08,
-            "trend": "down"
+            "buy_price": 2358000,
+            "sell_price": 2448000,
+            "change_nominal": 2000,
+            "change_percentage": 0.08,
+            "trend": "up"
         },
         {
             "weight": "2.13",
             "unit": "gram - DINAR G24",
-            "buy_price": 4704000,
-            "sell_price": 4842000,
-            "change_nominal": 2000,
-            "change_percentage": 0.04,
-            "trend": "up"
+            "buy_price": 4739000,
+            "sell_price": 4874000,
+            "change_nominal": -1000,
+            "change_percentage": -0.02,
+            "trend": "down"
         },
         {
             "weight": "4.25",
             "unit": "gram - DINAR G24",
-            "buy_price": 9387000,
-            "sell_price": 9570000,
+            "buy_price": 9457000,
+            "sell_price": 9635000,
             "change_nominal": -2000,
             "change_percentage": -0.02,
             "trend": "down"
@@ -509,107 +509,107 @@
         {
             "weight": "0.5",
             "unit": "gram - GALERI 24",
-            "buy_price": 1114000,
-            "sell_price": 1244000,
-            "change_nominal": -1000,
-            "change_percentage": -0.08,
+            "buy_price": 1122000,
+            "sell_price": 1253000,
+            "change_nominal": -2000,
+            "change_percentage": -0.16,
             "trend": "down"
         },
         {
             "weight": "1",
             "unit": "gram - GALERI 24",
-            "buy_price": 2233000,
-            "sell_price": 2372000,
-            "change_nominal": -1000,
-            "change_percentage": -0.04,
-            "trend": "down"
+            "buy_price": 2249000,
+            "sell_price": 2388000,
+            "change_nominal": 1000,
+            "change_percentage": 0.04,
+            "trend": "up"
         },
         {
             "weight": "2",
             "unit": "gram - GALERI 24",
-            "buy_price": 4457000,
-            "sell_price": 4686000,
-            "change_nominal": 1000,
-            "change_percentage": 0.02,
-            "trend": "up"
+            "buy_price": 4490000,
+            "sell_price": 4718000,
+            "change_nominal": -1000,
+            "change_percentage": -0.02,
+            "trend": "down"
         },
         {
             "weight": "5",
             "unit": "gram - GALERI 24",
-            "buy_price": 11143000,
-            "sell_price": 11630000,
-            "change_nominal": -1000,
-            "change_percentage": -0.01,
-            "trend": "down"
+            "buy_price": 11226000,
+            "sell_price": 11709000,
+            "change_nominal": 0,
+            "change_percentage": 0.0,
+            "trend": "flat"
         },
         {
             "weight": "10",
             "unit": "gram - GALERI 24",
-            "buy_price": 22287000,
-            "sell_price": 23196000,
-            "change_nominal": -1000,
-            "change_percentage": -0.0,
-            "trend": "down"
+            "buy_price": 22453000,
+            "sell_price": 23355000,
+            "change_nominal": 1000,
+            "change_percentage": 0.0,
+            "trend": "up"
         },
         {
             "weight": "25",
             "unit": "gram - GALERI 24",
-            "buy_price": 55445000,
-            "sell_price": 57678000,
-            "change_nominal": -2000,
+            "buy_price": 55856000,
+            "sell_price": 58073000,
+            "change_nominal": -1000,
             "change_percentage": -0.0,
             "trend": "down"
         },
         {
             "weight": "50",
             "unit": "gram - GALERI 24",
-            "buy_price": 110890000,
-            "sell_price": 115267000,
-            "change_nominal": 1000,
-            "change_percentage": 0.0,
-            "trend": "up"
+            "buy_price": 111713000,
+            "sell_price": 116053000,
+            "change_nominal": -2000,
+            "change_percentage": -0.0,
+            "trend": "down"
         },
         {
             "weight": "100",
             "unit": "gram - GALERI 24",
-            "buy_price": 221780000,
-            "sell_price": 230418000,
-            "change_nominal": -2000,
+            "buy_price": 223426000,
+            "sell_price": 231992000,
+            "change_nominal": -1000,
             "change_percentage": -0.0,
             "trend": "down"
         },
         {
             "weight": "250",
             "unit": "gram - GALERI 24",
-            "buy_price": 551706000,
-            "sell_price": 574630000,
-            "change_nominal": 0,
-            "change_percentage": 0.0,
-            "trend": "flat"
-        },
-        {
-            "weight": "500",
-            "unit": "gram - GALERI 24",
-            "buy_price": 1103412000,
-            "sell_price": 1149259000,
+            "buy_price": 555802000,
+            "sell_price": 578555000,
             "change_nominal": -1000,
             "change_percentage": -0.0,
             "trend": "down"
         },
         {
+            "weight": "500",
+            "unit": "gram - GALERI 24",
+            "buy_price": 1111605000,
+            "sell_price": 1157109000,
+            "change_nominal": 1000,
+            "change_percentage": 0.0,
+            "trend": "up"
+        },
+        {
             "weight": "1000",
             "unit": "gram - GALERI 24",
-            "buy_price": 2206825000,
-            "sell_price": 2298517000,
-            "change_nominal": -2000,
-            "change_percentage": -0.0,
-            "trend": "down"
+            "buy_price": 2223210000,
+            "sell_price": 2314217000,
+            "change_nominal": 2000,
+            "change_percentage": 0.0,
+            "trend": "up"
         },
         {
             "weight": "1",
             "unit": "gram - LOTUS ARCHI",
-            "buy_price": 2208000,
-            "sell_price": 2312000,
+            "buy_price": 2225000,
+            "sell_price": 2361000,
             "change_nominal": -1000,
             "change_percentage": -0.04,
             "trend": "down"
@@ -617,53 +617,62 @@
         {
             "weight": "5",
             "unit": "gram - LOTUS ARCHI",
-            "buy_price": 11044000,
-            "sell_price": 11352000,
-            "change_nominal": 0,
-            "change_percentage": 0.0,
-            "trend": "flat"
+            "buy_price": 11126000,
+            "sell_price": 11609000,
+            "change_nominal": 2000,
+            "change_percentage": 0.02,
+            "trend": "up"
         },
         {
             "weight": "10",
             "unit": "gram - LOTUS ARCHI",
-            "buy_price": 22089000,
-            "sell_price": 22646000,
-            "change_nominal": 0,
-            "change_percentage": 0.0,
-            "trend": "flat"
-        },
-        {
-            "weight": "25",
-            "unit": "gram - LOTUS ARCHI",
-            "buy_price": 54950000,
-            "sell_price": 56336000,
+            "buy_price": 22253000,
+            "sell_price": 23160000,
             "change_nominal": 1000,
             "change_percentage": 0.0,
             "trend": "up"
         },
         {
-            "weight": "50",
+            "weight": "25",
             "unit": "gram - LOTUS ARCHI",
-            "buy_price": 109901000,
-            "sell_price": 112591000,
-            "change_nominal": -2000,
+            "buy_price": 55358000,
+            "sell_price": 57620000,
+            "change_nominal": -1000,
             "change_percentage": -0.0,
             "trend": "down"
+        },
+        {
+            "weight": "50",
+            "unit": "gram - LOTUS ARCHI",
+            "buy_price": 110716000,
+            "sell_price": 115158000,
+            "change_nominal": 1000,
+            "change_percentage": 0.0,
+            "trend": "up"
         },
         {
             "weight": "100",
             "unit": "gram - LOTUS ARCHI",
-            "buy_price": 219802000,
-            "sell_price": 225101000,
+            "buy_price": 221433000,
+            "sell_price": 230237000,
             "change_nominal": -2000,
             "change_percentage": -0.0,
             "trend": "down"
         },
         {
+            "weight": "0.1",
+            "unit": "gram - LOTUS ARCHI GIFT",
+            "buy_price": 0,
+            "sell_price": 323000,
+            "change_nominal": 0,
+            "change_percentage": 0.0,
+            "trend": "flat"
+        },
+        {
             "weight": "0.5",
             "unit": "gram - LOTUS ARCHI GIFT",
-            "buy_price": 1104000,
-            "sell_price": 1259000,
+            "buy_price": 1112000,
+            "sell_price": 1292000,
             "change_nominal": 1000,
             "change_percentage": 0.08,
             "trend": "up"
@@ -671,43 +680,43 @@
         {
             "weight": "0.5",
             "unit": "gram - SENTRA BUYBACK",
-            "buy_price": 1052000,
+            "buy_price": 1059000,
             "sell_price": 0,
-            "change_nominal": 2000,
+            "change_nominal": 0,
             "change_percentage": 0.0,
-            "trend": "up"
+            "trend": "flat"
         },
         {
             "weight": "1",
             "unit": "gram - SENTRA BUYBACK",
-            "buy_price": 2104000,
-            "sell_price": 0,
-            "change_nominal": 0,
-            "change_percentage": 0.0,
-            "trend": "flat"
-        },
-        {
-            "weight": "2",
-            "unit": "gram - SENTRA BUYBACK",
-            "buy_price": 4208000,
-            "sell_price": 0,
-            "change_nominal": 0,
-            "change_percentage": 0.0,
-            "trend": "flat"
-        },
-        {
-            "weight": "3",
-            "unit": "gram - SENTRA BUYBACK",
-            "buy_price": 6312000,
+            "buy_price": 2119000,
             "sell_price": 0,
             "change_nominal": 1000,
             "change_percentage": 0.0,
             "trend": "up"
         },
         {
+            "weight": "2",
+            "unit": "gram - SENTRA BUYBACK",
+            "buy_price": 4239000,
+            "sell_price": 0,
+            "change_nominal": -2000,
+            "change_percentage": 0.0,
+            "trend": "down"
+        },
+        {
+            "weight": "3",
+            "unit": "gram - SENTRA BUYBACK",
+            "buy_price": 6359000,
+            "sell_price": 0,
+            "change_nominal": 0,
+            "change_percentage": 0.0,
+            "trend": "flat"
+        },
+        {
             "weight": "5",
             "unit": "gram - SENTRA BUYBACK",
-            "buy_price": 10521000,
+            "buy_price": 10599000,
             "sell_price": 0,
             "change_nominal": 2000,
             "change_percentage": 0.0,
@@ -716,52 +725,52 @@
         {
             "weight": "10",
             "unit": "gram - SENTRA BUYBACK",
-            "buy_price": 21042000,
-            "sell_price": 0,
-            "change_nominal": 1000,
-            "change_percentage": 0.0,
-            "trend": "up"
-        },
-        {
-            "weight": "25",
-            "unit": "gram - SENTRA BUYBACK",
-            "buy_price": 52606000,
-            "sell_price": 0,
-            "change_nominal": 1000,
-            "change_percentage": 0.0,
-            "trend": "up"
-        },
-        {
-            "weight": "50",
-            "unit": "gram - SENTRA BUYBACK",
-            "buy_price": 105213000,
-            "sell_price": 0,
-            "change_nominal": 0,
-            "change_percentage": 0.0,
-            "trend": "flat"
-        },
-        {
-            "weight": "100",
-            "unit": "gram - SENTRA BUYBACK",
-            "buy_price": 210427000,
+            "buy_price": 21198000,
             "sell_price": 0,
             "change_nominal": -2000,
             "change_percentage": 0.0,
             "trend": "down"
         },
         {
-            "weight": "250",
+            "weight": "25",
             "unit": "gram - SENTRA BUYBACK",
-            "buy_price": 526068000,
+            "buy_price": 52997000,
+            "sell_price": 0,
+            "change_nominal": 0,
+            "change_percentage": 0.0,
+            "trend": "flat"
+        },
+        {
+            "weight": "50",
+            "unit": "gram - SENTRA BUYBACK",
+            "buy_price": 105994000,
+            "sell_price": 0,
+            "change_nominal": -2000,
+            "change_percentage": 0.0,
+            "trend": "down"
+        },
+        {
+            "weight": "100",
+            "unit": "gram - SENTRA BUYBACK",
+            "buy_price": 211989000,
             "sell_price": 0,
             "change_nominal": 1000,
             "change_percentage": 0.0,
             "trend": "up"
         },
         {
+            "weight": "250",
+            "unit": "gram - SENTRA BUYBACK",
+            "buy_price": 529974000,
+            "sell_price": 0,
+            "change_nominal": -2000,
+            "change_percentage": 0.0,
+            "trend": "down"
+        },
+        {
             "weight": "500",
             "unit": "gram - SENTRA BUYBACK",
-            "buy_price": 1052137000,
+            "buy_price": 1059948000,
             "sell_price": 0,
             "change_nominal": 1000,
             "change_percentage": 0.0,
@@ -770,35 +779,35 @@
         {
             "weight": "1000",
             "unit": "gram - SENTRA BUYBACK",
-            "buy_price": 2104274000,
+            "buy_price": 2119897000,
             "sell_price": 0,
-            "change_nominal": -2000,
-            "change_percentage": 0.0,
-            "trend": "down"
-        },
-        {
-            "weight": "0.5",
-            "unit": "gram - UBS",
-            "buy_price": 1104000,
-            "sell_price": 1295000,
-            "change_nominal": 2000,
-            "change_percentage": 0.15,
-            "trend": "up"
-        },
-        {
-            "weight": "1",
-            "unit": "gram - UBS",
-            "buy_price": 2208000,
-            "sell_price": 2395000,
             "change_nominal": 0,
             "change_percentage": 0.0,
             "trend": "flat"
         },
         {
+            "weight": "0.5",
+            "unit": "gram - UBS",
+            "buy_price": 1112000,
+            "sell_price": 1303000,
+            "change_nominal": -1000,
+            "change_percentage": -0.08,
+            "trend": "down"
+        },
+        {
+            "weight": "1",
+            "unit": "gram - UBS",
+            "buy_price": 2225000,
+            "sell_price": 2411000,
+            "change_nominal": 1000,
+            "change_percentage": 0.04,
+            "trend": "up"
+        },
+        {
             "weight": "2",
             "unit": "gram - UBS",
-            "buy_price": 4417000,
-            "sell_price": 4752000,
+            "buy_price": 4450000,
+            "sell_price": 4785000,
             "change_nominal": -1000,
             "change_percentage": -0.02,
             "trend": "down"
@@ -806,26 +815,26 @@
         {
             "weight": "5",
             "unit": "gram - UBS",
-            "buy_price": 11044000,
-            "sell_price": 11743000,
-            "change_nominal": -1000,
-            "change_percentage": -0.01,
-            "trend": "down"
+            "buy_price": 11126000,
+            "sell_price": 11824000,
+            "change_nominal": 1000,
+            "change_percentage": 0.01,
+            "trend": "up"
         },
         {
             "weight": "10",
             "unit": "gram - UBS",
-            "buy_price": 22089000,
-            "sell_price": 23362000,
-            "change_nominal": 0,
+            "buy_price": 22253000,
+            "sell_price": 23522000,
+            "change_nominal": 1000,
             "change_percentage": 0.0,
-            "trend": "flat"
+            "trend": "up"
         },
         {
             "weight": "25",
             "unit": "gram - UBS",
-            "buy_price": 54950000,
-            "sell_price": 58291000,
+            "buy_price": 55358000,
+            "sell_price": 58689000,
             "change_nominal": 1000,
             "change_percentage": 0.0,
             "trend": "up"
@@ -833,53 +842,53 @@
         {
             "weight": "50",
             "unit": "gram - UBS",
-            "buy_price": 109901000,
-            "sell_price": 116343000,
-            "change_nominal": 0,
-            "change_percentage": 0.0,
-            "trend": "flat"
-        },
-        {
-            "weight": "100",
-            "unit": "gram - UBS",
-            "buy_price": 219802000,
-            "sell_price": 232593000,
+            "buy_price": 110716000,
+            "sell_price": 117137000,
             "change_nominal": -2000,
             "change_percentage": -0.0,
             "trend": "down"
         },
         {
-            "weight": "250",
+            "weight": "100",
             "unit": "gram - UBS",
-            "buy_price": 547871000,
-            "sell_price": 581312000,
+            "buy_price": 221433000,
+            "sell_price": 234182000,
             "change_nominal": 2000,
             "change_percentage": 0.0,
             "trend": "up"
+        },
+        {
+            "weight": "250",
+            "unit": "gram - UBS",
+            "buy_price": 551939000,
+            "sell_price": 585283000,
+            "change_nominal": 0,
+            "change_percentage": 0.0,
+            "trend": "flat"
         },
         {
             "weight": "500",
             "unit": "gram - UBS",
-            "buy_price": 1095742000,
-            "sell_price": 1161258000,
-            "change_nominal": 1000,
+            "buy_price": 1103878000,
+            "sell_price": 1169190000,
+            "change_nominal": 0,
             "change_percentage": 0.0,
-            "trend": "up"
+            "trend": "flat"
         },
         {
             "weight": "2",
             "unit": "gram - UBS ANNA",
-            "buy_price": 4417000,
-            "sell_price": 4762000,
-            "change_nominal": 2000,
-            "change_percentage": 0.04,
+            "buy_price": 4450000,
+            "sell_price": 4794000,
+            "change_nominal": 1000,
+            "change_percentage": 0.02,
             "trend": "up"
         },
         {
             "weight": "5",
             "unit": "gram - UBS ANNA",
-            "buy_price": 11044000,
-            "sell_price": 11709000,
+            "buy_price": 11126000,
+            "sell_price": 11789000,
             "change_nominal": -1000,
             "change_percentage": -0.01,
             "trend": "down"
@@ -887,118 +896,118 @@
         {
             "weight": "10",
             "unit": "gram - UBS ANNA",
-            "buy_price": 22089000,
-            "sell_price": 23258000,
-            "change_nominal": -2000,
-            "change_percentage": -0.01,
-            "trend": "down"
+            "buy_price": 22253000,
+            "sell_price": 23417000,
+            "change_nominal": 0,
+            "change_percentage": 0.0,
+            "trend": "flat"
         },
         {
             "weight": "0.1",
             "unit": "gram - UBS DISNEY",
             "buy_price": 0,
-            "sell_price": 319000,
-            "change_nominal": 1000,
-            "change_percentage": 0.31,
-            "trend": "up"
+            "sell_price": 321000,
+            "change_nominal": 0,
+            "change_percentage": 0.0,
+            "trend": "flat"
         },
         {
             "weight": "0.5",
             "unit": "gram - UBS DISNEY",
-            "buy_price": 1104000,
-            "sell_price": 1297000,
-            "change_nominal": -1000,
-            "change_percentage": -0.08,
-            "trend": "down"
+            "buy_price": 1112000,
+            "sell_price": 1305000,
+            "change_nominal": 0,
+            "change_percentage": 0.0,
+            "trend": "flat"
         },
         {
             "weight": "2",
             "unit": "gram - UBS DISNEY",
-            "buy_price": 4417000,
-            "sell_price": 4762000,
-            "change_nominal": 1000,
-            "change_percentage": 0.02,
-            "trend": "up"
-        },
-        {
-            "weight": "5",
-            "unit": "gram - UBS DISNEY",
-            "buy_price": 11044000,
-            "sell_price": 11709000,
+            "buy_price": 4450000,
+            "sell_price": 4794000,
             "change_nominal": -1000,
-            "change_percentage": -0.01,
+            "change_percentage": -0.02,
             "trend": "down"
-        },
-        {
-            "weight": "10",
-            "unit": "gram - UBS DISNEY",
-            "buy_price": 22089000,
-            "sell_price": 23258000,
-            "change_nominal": -2000,
-            "change_percentage": -0.01,
-            "trend": "down"
-        },
-        {
-            "weight": "2",
-            "unit": "gram - UBS ELSA",
-            "buy_price": 4417000,
-            "sell_price": 4762000,
-            "change_nominal": 1000,
-            "change_percentage": 0.02,
-            "trend": "up"
         },
         {
             "weight": "5",
-            "unit": "gram - UBS ELSA",
-            "buy_price": 11044000,
-            "sell_price": 11709000,
+            "unit": "gram - UBS DISNEY",
+            "buy_price": 11126000,
+            "sell_price": 11789000,
             "change_nominal": -2000,
             "change_percentage": -0.02,
             "trend": "down"
         },
         {
             "weight": "10",
+            "unit": "gram - UBS DISNEY",
+            "buy_price": 22253000,
+            "sell_price": 23417000,
+            "change_nominal": 0,
+            "change_percentage": 0.0,
+            "trend": "flat"
+        },
+        {
+            "weight": "2",
             "unit": "gram - UBS ELSA",
-            "buy_price": 22089000,
-            "sell_price": 23258000,
-            "change_nominal": -2000,
-            "change_percentage": -0.01,
-            "trend": "down"
-        },
-        {
-            "weight": "2",
-            "unit": "gram - UBS HELLO KITTY",
-            "buy_price": 4417000,
-            "sell_price": 4762000,
-            "change_nominal": 0,
-            "change_percentage": 0.0,
-            "trend": "flat"
-        },
-        {
-            "weight": "2",
-            "unit": "gram - UBS MICKEY FULLBODY",
-            "buy_price": 4417000,
-            "sell_price": 4762000,
-            "change_nominal": 0,
-            "change_percentage": 0.0,
-            "trend": "flat"
+            "buy_price": 4450000,
+            "sell_price": 4794000,
+            "change_nominal": 1000,
+            "change_percentage": 0.02,
+            "trend": "up"
         },
         {
             "weight": "5",
-            "unit": "gram - UBS MICKEY FULLBODY",
-            "buy_price": 11044000,
-            "sell_price": 11709000,
+            "unit": "gram - UBS ELSA",
+            "buy_price": 11126000,
+            "sell_price": 11789000,
             "change_nominal": -1000,
             "change_percentage": -0.01,
             "trend": "down"
         },
         {
             "weight": "10",
-            "unit": "gram - UBS MICKEY FULLBODY",
-            "buy_price": 22089000,
-            "sell_price": 23258000,
+            "unit": "gram - UBS ELSA",
+            "buy_price": 22253000,
+            "sell_price": 23417000,
             "change_nominal": 2000,
             "change_percentage": 0.01,
+            "trend": "up"
+        },
+        {
+            "weight": "2",
+            "unit": "gram - UBS HELLO KITTY",
+            "buy_price": 4450000,
+            "sell_price": 4794000,
+            "change_nominal": -1000,
+            "change_percentage": -0.02,
+            "trend": "down"
+        },
+        {
+            "weight": "2",
+            "unit": "gram - UBS MICKEY FULLBODY",
+            "buy_price": 4450000,
+            "sell_price": 4794000,
+            "change_nominal": -2000,
+            "change_percentage": -0.04,
+            "trend": "down"
+        },
+        {
+            "weight": "5",
+            "unit": "gram - UBS MICKEY FULLBODY",
+            "buy_price": 11126000,
+            "sell_price": 11789000,
+            "change_nominal": -2000,
+            "change_percentage": -0.02,
+            "trend": "down"
+        },
+        {
+            "weight": "10",
+            "unit": "gram - UBS MICKEY FULLBODY",
+            "buy_price": 22253000,
+            "sell_price": 23417000,
+            "change_nominal": 1000,
+            "change_percentage": 0.0,
             "trend": "up"
         }
     ]
