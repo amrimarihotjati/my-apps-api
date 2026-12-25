@@ -1,12 +1,6 @@
 [
     {
         "vendor": "gram - ANTAM",
-        "date": "2025-12-25",
-        "buy_price": 2317686,
-        "sell_price": 2616686
-    },
-    {
-        "vendor": "gram - ANTAM",
         "date": "2025-12-26",
         "buy_price": 2313642,
         "sell_price": 2612642
@@ -1186,12 +1180,6 @@
         "date": "2026-07-10",
         "buy_price": 2397594,
         "sell_price": 2696594
-    },
-    {
-        "vendor": "gram - ANTAM MULIA RETRO",
-        "date": "2025-12-25",
-        "buy_price": 2401652,
-        "sell_price": 2615652
     },
     {
         "vendor": "gram - ANTAM MULIA RETRO",
@@ -2377,12 +2365,6 @@
     },
     {
         "vendor": "gram - ANTAM NON PEGADAIAN",
-        "date": "2025-12-25",
-        "buy_price": 2225711,
-        "sell_price": 2568711
-    },
-    {
-        "vendor": "gram - ANTAM NON PEGADAIAN",
         "date": "2025-12-26",
         "buy_price": 2228639,
         "sell_price": 2571639
@@ -3562,12 +3544,6 @@
         "date": "2026-07-10",
         "buy_price": 2255149,
         "sell_price": 2598149
-    },
-    {
-        "vendor": "gram - GALERI 24",
-        "date": "2025-12-25",
-        "buy_price": 2364960,
-        "sell_price": 2528960
     },
     {
         "vendor": "gram - GALERI 24",
@@ -4753,12 +4729,6 @@
     },
     {
         "vendor": "gram - LOTUS ARCHI",
-        "date": "2025-12-25",
-        "buy_price": 2340604,
-        "sell_price": 2443604
-    },
-    {
-        "vendor": "gram - LOTUS ARCHI",
         "date": "2025-12-26",
         "buy_price": 2340793,
         "sell_price": 2443793
@@ -5941,12 +5911,6 @@
     },
     {
         "vendor": "gram - SENTRA BUYBACK",
-        "date": "2025-12-25",
-        "buy_price": 2274888,
-        "sell_price": -59112
-    },
-    {
-        "vendor": "gram - SENTRA BUYBACK",
         "date": "2025-12-26",
         "buy_price": 2278876,
         "sell_price": -55124
@@ -7126,12 +7090,6 @@
         "date": "2026-07-10",
         "buy_price": 2292088,
         "sell_price": -41912
-    },
-    {
-        "vendor": "gram - UBS",
-        "date": "2025-12-25",
-        "buy_price": 2328888,
-        "sell_price": 2512888
     },
     {
         "vendor": "gram - UBS",
@@ -15704,6 +15662,54 @@
     {
         "vendor": "gram - UBS",
         "date": "2026-12-25",
+        "buy_price": 2171000,
+        "sell_price": 2351000
+    },
+    {
+        "vendor": "gram - ANTAM",
+        "date": "2026-12-26",
+        "buy_price": 2171000,
+        "sell_price": 2477000
+    },
+    {
+        "vendor": "gram - ANTAM BATIK",
+        "date": "2026-12-26",
+        "buy_price": 2328000,
+        "sell_price": 0
+    },
+    {
+        "vendor": "gram - ANTAM MULIA RETRO",
+        "date": "2026-12-26",
+        "buy_price": 2171000,
+        "sell_price": 2333000
+    },
+    {
+        "vendor": "gram - ANTAM NON PEGADAIAN",
+        "date": "2026-12-26",
+        "buy_price": 2068000,
+        "sell_price": 2333000
+    },
+    {
+        "vendor": "gram - GALERI 24",
+        "date": "2026-12-26",
+        "buy_price": 2194000,
+        "sell_price": 2329000
+    },
+    {
+        "vendor": "gram - LOTUS ARCHI",
+        "date": "2026-12-26",
+        "buy_price": 2171000,
+        "sell_price": 2354000
+    },
+    {
+        "vendor": "gram - SENTRA BUYBACK",
+        "date": "2026-12-26",
+        "buy_price": 2068000,
+        "sell_price": 0
+    },
+    {
+        "vendor": "gram - UBS",
+        "date": "2026-12-26",
         "buy_price": 2171000,
         "sell_price": 2351000
     }
